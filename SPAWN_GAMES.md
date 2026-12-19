@@ -21,11 +21,11 @@ Dec 14, 2026); it only needs that crew access, no export button exists.
 
 | # | Spawn game | Play / project link | Spawn git repo | GitHub home for its code | Repo sync / code copy state Dec 18, 2026 |
 |---|---|---|---|---|---|
-| 1 | Bannon (den — house by a lake, not a game) | https://www.spawn.co/@mhvnsnt/bannon | https://git.spawn.co/@mhvnsnt/bannon.git | mhvnsnt/Bannon-game (working) + mhvnsnt/Bannon (archive, over quota) | Den only, no wrestling content; code copy not yet pulled; version unconfirmed Dec 18 |
-| 2 | Untitled game (game-2, empty starter — identity confirmed Dec 14) | https://www.spawn.co/@mhvnsnt/game-2 | https://git.spawn.co/@mhvnsnt/game-2.git | None needed while empty | Nothing built as of Dec 14; Dec 18 version/state unconfirmed, recheck owed |
-| 3 | Top Rope: Broken Architect | https://www.spawn.co/@mhvnsnt/top-rope-broken-architect | https://git.spawn.co/@mhvnsnt/top-rope-broken-architect.git | mhvnsnt/Bannon-game `top-rope/spawn-world/` | Bannon-game main 3c2d523 (Dec 18 17:24 CST): rounds 4o-4s logged in top-rope/docs/DEV_LOG.md, 4r result in, 4s sent (skin/garment split gate); rigged 21/21, motion gates 21/21, visual 16/21. Savi world source code copy still owed; Spawn version unconfirmed Dec 18 (v436 was Dec 14) |
-| 4 | Dream Girl diary hub | https://www.spawn.co/@mhvnsnt/game-4 | https://git.spawn.co/@mhvnsnt/game-4.git | mhvnsnt/dream-girl `spawn/diary-hub/spawn-world/` | dream-girl main e83eecc (Dec 18 12:35 CST, show work CUT 001R v9); Spawn diary-hub docs frozen at Dec 14, no repo evidence game-4 changed since; byte-exact git pull still owed; Spawn version unconfirmed Dec 18 (~v12 was Dec 14) |
-| 5 | Cape Jones | https://www.spawn.co/@mhvnsnt/cape-jones | https://git.spawn.co/@mhvnsnt/cape-jones.git | mhvnsnt/cape-jones `spawn/game/` | cape-jones main e08be55 (Dec 18 17:25 CST, Claude Turnaround round 4 merged); spawn/DEVLOG.md has Dec 18 Savi Tripo round; PR #477 Purple Lot 3D open, conflicting, NOT merged; code pull into spawn/game/ still owed; Spawn version unconfirmed Dec 18 (~v8 was Dec 14). First build: living room + parking lot, LED remote turns lot purple, touch controls |
+| 1 | Bannon (den — house by a lake, not a game) | https://www.spawn.co/@mhvnsnt/bannon | https://git.spawn.co/@mhvnsnt/bannon.git | mhvnsnt/Bannon-game (working) + mhvnsnt/Bannon (archive, over quota) | Den only, no wrestling content; CODE COPIED Dec 18 2026: mhvnsnt/Bannon-game `spawn/bannon-den/` commit 7928e57e (109 files, SPAWN_PULL.md + hash manifest) |
+| 2 | Untitled game (game-2, empty starter — identity confirmed Dec 14) | https://www.spawn.co/@mhvnsnt/game-2 | https://git.spawn.co/@mhvnsnt/game-2.git | mhvnsnt/m-spawn `spawn/game-2/` | CODE COPIED Dec 18 2026: mhvnsnt/m-spawn `spawn/game-2/` commit 649643ca (13 files, SPAWN_PULL.md + hash manifest) |
+| 3 | Top Rope: Broken Architect | https://www.spawn.co/@mhvnsnt/top-rope-broken-architect | https://git.spawn.co/@mhvnsnt/top-rope-broken-architect.git | mhvnsnt/Bannon-game `top-rope/spawn-world/` | Bannon-game main 3c2d523 (Dec 18 17:24 CST): rounds 4o-4s logged in top-rope/docs/DEV_LOG.md, 4r result in, 4s sent (skin/garment split gate); rigged 21/21, motion gates 21/21, visual 16/21. SAVI CODE COPIED Dec 18 2026: mhvnsnt/Bannon-game `top-rope/spawn-world/` commit f9d6c678 (350 files, Spawn head 5a698a4f, SPAWN_PULL.md + hash manifest, verified on origin/main). Top Rope CONVERGES INTO BANNON per owner order Dec 18 20:41 CST — not a separate thing; convergence wiring into Bannon systems proceeds from this copy |
+| 4 | Dream Girl diary hub | https://www.spawn.co/@mhvnsnt/game-4 | https://git.spawn.co/@mhvnsnt/game-4.git | mhvnsnt/dream-girl `spawn/diary-hub/spawn-world/` | dream-girl main e83eecc (Dec 18 12:35 CST, show work CUT 001R v9); Spawn diary-hub docs frozen at Dec 14, no repo evidence game-4 changed since; CODE COPIED Dec 18 2026: mhvnsnt/dream-girl `spawn/diary-hub/spawn-world/` commit 321a1a37 (13 files, SPAWN_PULL.md + hash manifest) |
+| 5 | Cape Jones | https://www.spawn.co/@mhvnsnt/cape-jones | https://git.spawn.co/@mhvnsnt/cape-jones.git | mhvnsnt/cape-jones `spawn/game/` | cape-jones main e08be55 (Dec 18 17:25 CST, Claude Turnaround round 4 merged); spawn/DEVLOG.md has Dec 18 Savi Tripo round; PR #477 Purple Lot 3D open, conflicting, NOT merged; CODE COPIED Dec 18 2026: mhvnsnt/cape-jones `spawn/game/` commit c37f2ec3 (25 files, SPAWN_PULL.md + hash manifest). First build: living room + parking lot, LED remote turns lot purple, touch controls |
 
 ## Savi, per game
 
@@ -91,3 +91,22 @@ Show fixes/improvements on VIDEO and keep improving by pulling GTA VI, Lyra/Unre
 ### Top Rope converges into Bannon (owner order 2026-12-18 20:41 CST)
 
 Top Rope (Spawn.co) converges into Bannon: mix both branches together, Top Rope material fixes/adds to Bannon and vice versa; it is not a standalone silo. Video proof per wave. Savi builds Top Rope; Muse is messenger only for Top Rope unless the owner lifts that. HUD and labeled buttons always stay (names, life bars, labeled controls; text dumps off never means HUD off). Referee-clean standard: every model, fighters included, as clean as the referee/source — no crush/twist/cross/fold; agents audit/watch proof themselves and name defects, never make the owner name them. Source-exact animations first (exactly like the source on both models), then real physics variation on top so moves are not canned and can land/hit differently each time. No procedural ring fallback: the high-quality 2K-parts ring/mat is default; procedural only when the player chooses it, and fallback must fail loud, never silently show.
+
+## Code copy COMPLETE Dec 18, 2026 (supersedes all 'copy owed/awaiting yes' text above)
+
+Owner said yes Dec 18 2026 20:36-20:37 CST: copy all Spawn code into the
+repos, merge to main, each game in its appropriate repo. Done for all five
+current Spawn heads, each with SPAWN_PULL.md + SPAWN_PULL_MANIFEST.json
+(per-file SHA-256):
+
+- Cape Jones -> mhvnsnt/cape-jones `spawn/game/` c37f2ec3 (25 files)
+- Dream Girl (game-4) -> mhvnsnt/dream-girl `spawn/diary-hub/spawn-world/` 321a1a37 (13 files)
+- game-2 -> mhvnsnt/m-spawn `spawn/game-2/` 649643ca (13 files)
+- Bannon den -> mhvnsnt/Bannon-game `spawn/bannon-den/` 7928e57e (109 files)
+- Top Rope: Broken Architect -> mhvnsnt/Bannon-game `top-rope/spawn-world/` f9d6c678 (350 files, Spawn head 5a698a4f, verified on origin/main)
+
+Top Rope converges INTO Bannon per owner (Dec 18 20:41 CST): mix both
+branches together, Top Rope material fixes/adds to Bannon and vice versa,
+video proof per wave; the copy above is the clean Savi tree inside Bannon,
+not a standalone silo. Repeat the pull after every future Savi round.
+No credentials in any repo; Spawn sign-in Google only, agent clicks.
