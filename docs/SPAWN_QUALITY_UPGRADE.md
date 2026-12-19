@@ -174,20 +174,27 @@ layout data only, no RAGE meshes — honest limit), XXXSL fitted-clothing
 
 Pick: Cape Jones lighting on the real model (fastest real proof: the
 140-joint Tripo Jones GLB + walk_clean clip already held, no credits,
-no procedural substitute). Proof: Blender Eevee, retail 3-point rig —
-amber key (lounge) crossfading to purple rim (lot), the game's own two
-complaint colours — AgX medium-high contrast, shadow-catcher ground,
-slow camera arc, 6 s / 24 fps / 960×540.
-Files: `spawn-quality-dec18/wave1-cape-jones-lighting-proof.mp4`,
-`wave1_still.png`, `wave1_cape_lighting.py` (in cape-jones repo under
-`spawn/quality/`; working copies in ~/workspace/spawn-quality-dec18/).
-Honest scope: this proves the lighting grade on the real model; it is
-not yet inside the Spawn game (port values to lib/light + rim.js is
-wave 1b, next), and the set behind him is still the procedural boxes
-until wave 2 — backdrop here is deliberately plain so no procedural
-set is passed off as the upgrade. Defects named after eye-check in the
-dev log below.
+no procedural substitute). Proof route executed: real round-7 Jones GLB, walk_clean clip, toon/ink
+grade, amber (lounge) -> purple (lot) lighting crossfade — the game's
+own two complaint colours — over the existing lot plate
+(plate_nojones, existing material first). Stills eye-checked:
+wave1_still.jpg (amber), wave1_still_purple.jpg (purple) in cape-jones
+`spawn/quality/`. Defects named: side-profile walk only, white suit
+washes pale under amber, cape reads near-black slab, contact shadow is
+a soft ellipse not a cast shadow, plate is 2D board not the 3D set.
+Video: two attempts starved/killed on the shared VM (Blender Eevee
+11 min/38 s CPU; CPU raster 64-frame render killed at frame ~48,
+load avg 26-30 on 1.5 CPU, mp4 unfinalized and deleted). Workaround
+ready to run when load drops: `python3 wave1_render.py` in
+~/workspace/spawn-quality-dec18/ (64 frames, 16 fps, incremental PNGs
+then ffmpeg; script landed in cape-jones spawn/quality/). Blender
+Eevee version also landed (wave1_cape_lighting.py) for a quiet machine.
+Honest scope: lighting grade proven in stills on the real model; not
+yet inside the Spawn game (port values to lib/light + rim.js = wave
+1b), set still procedural boxes until wave 2.
 
 ## Dev log
-- Dec 18/19: audit + this plan landed m-spawn main; pointers landed
-  cape-jones, dream-girl, Bannon-game main. Wave 1 render started.
+- Dec 18/19: audit + plan landed m-spawn e52480426e; pointers cape-jones
+  9a48021f93, dream-girl 4e9f12840d, Bannon-game 364b1dc7ab. Wave 1
+  stills eye-checked + scripts landed cape-jones spawn/quality/;
+  video render starved under VM load, rerun command above.
