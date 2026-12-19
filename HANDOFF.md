@@ -128,8 +128,8 @@ Draft/DO NOT MERGE/HELD PRs never blind-merged.
   editor standing on all five games (cape-jones, top-rope-broken-architect,
   game-4 Dream Girl, game-2, bannon den). Accept route: GET /api/invites,
   POST /api/invites/<id>/accept. Cape Jones Spawn code cloned Dec 18
-  (25 files); copying all five games' code into GitHub repos awaits Marq's
-  plain yes after an execution-risk check on the cloned code.
+  (25 files); copying all five games' code into GitHub repos was approved by Marq
+  Dec 18 20:36-20:37 CST and COMPLETED Dec 18 (see final update below).
 - Pantera/Cape Tripo round 3 landed cape-jones main 5dc8fef4 Dec 18:
   Pantera attires 100, rig/weights 94, motion 92, swaps 90, composite 80;
   Cape Tripo rig 92, motion 91, cloth/cape 85, mouth/blinks 88. Swap gag
@@ -149,3 +149,20 @@ Show fixes/improvements on VIDEO and keep improving by pulling GTA VI, Lyra/Unre
 ### Top Rope converges into Bannon (owner order 2026-12-18 20:41 CST)
 
 Top Rope (Spawn.co) converges into Bannon: mix both branches together, Top Rope material fixes/adds to Bannon and vice versa; it is not a standalone silo. Video proof per wave. Savi builds Top Rope; Muse is messenger only for Top Rope unless the owner lifts that. HUD and labeled buttons always stay (names, life bars, labeled controls; text dumps off never means HUD off). Referee-clean standard: every model, fighters included, as clean as the referee/source — no crush/twist/cross/fold; agents audit/watch proof themselves and name defects, never make the owner name them. Source-exact animations first (exactly like the source on both models), then real physics variation on top so moves are not canned and can land/hit differently each time. No procedural ring fallback: the high-quality 2K-parts ring/mat is default; procedural only when the player chooses it, and fallback must fail loud, never silently show.
+
+## Final update Dec 18, 2026 — all 5 Spawn games copied into repos
+
+Supersedes every 'awaiting yes / copy pending / copy owed' line above.
+Owner yes Dec 18 20:36-20:37 CST. All five current Spawn heads copied
+byte-exact into matching repos on main, each with SPAWN_PULL.md +
+SPAWN_PULL_MANIFEST.json (per-file SHA-256):
+
+- Cape Jones -> mhvnsnt/cape-jones `spawn/game/` c37f2ec3 (25 files)
+- Dream Girl (game-4) -> mhvnsnt/dream-girl `spawn/diary-hub/spawn-world/` 321a1a37 (13 files)
+- game-2 -> mhvnsnt/m-spawn `spawn/game-2/` 649643ca (13 files)
+- Bannon den -> mhvnsnt/Bannon-game `spawn/bannon-den/` 7928e57e (109 files)
+- Top Rope -> mhvnsnt/Bannon-game `top-rope/spawn-world/` f9d6c678 (350 files, Spawn head 5a698a4f, verified on origin/main)
+
+Top Rope converges into Bannon per owner order Dec 18 20:41 CST, not its
+own separate thing; convergence wiring waves follow from the copy.
+Repeat pull after every Savi round. No credentials in repos.
