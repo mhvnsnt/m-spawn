@@ -182,13 +182,24 @@ wave1_still.jpg (amber), wave1_still_purple.jpg (purple) in cape-jones
 `spawn/quality/`. Defects named: side-profile walk only, white suit
 washes pale under amber, cape reads near-black slab, contact shadow is
 a soft ellipse not a cast shadow, plate is 2D board not the 3D set.
-Video: two attempts starved/killed on the shared VM (Blender Eevee
-11 min/38 s CPU; CPU raster 64-frame render killed at frame ~48,
-load avg 26-30 on 1.5 CPU, mp4 unfinalized and deleted). Workaround
-ready to run when load drops: `python3 wave1_render.py` in
-~/workspace/spawn-quality-dec18/ (64 frames, 16 fps, incremental PNGs
-then ffmpeg; script landed in cape-jones spawn/quality/). Blender
-Eevee version also landed (wave1_cape_lighting.py) for a quiet machine.
+Video: DONE Dec 19 — `wave1-cape-jones-lighting-proof.mp4` landed
+cape-jones main 3540eb2204 (spawn/quality/, blob 35ec0dd0 verified on
+origin/main), 6 s / 24 fps / 144 frames / 1280x720, amber -> purple
+crossfade + slow yaw arc, frames eye-checked at 0.2/2/3/4/5.8 s.
+Route: incremental PNG frames from 4 workers then ffmpeg (survives
+VM kills; two frames re-rendered after a restart truncated them).
+Fixes in this pass: plate ghost smudge + baked contact shadow
+clone-stamped out of plate_nojones from clean areas of the same
+plate; tint multipliers capped <=1.0 + figure exposure 0.94 so the
+white suit highlights stop blowing out. Updated stills
+(wave1_still.png / wave1_still_purple.png) + wave1_render.py landed
+in the same commit. Blender Eevee version (wave1_cape_lighting.py,
+AgX 3-point) stays landed for a quiet machine.
+Defects named after eye-check: hunched walk pose (known, round 7
+fixing), cape reads near-black stiff slab, contact shadow is a soft
+ellipse not foot-locked/cast, side profile only, plate is a 2D
+board not the 3D set, faint tonal patch left of Jones where the
+ghost was stamped out, white boots read near-barefoot.
 Honest scope: lighting grade proven in stills on the real model; not
 yet inside the Spawn game (port values to lib/light + rim.js = wave
 1b), set still procedural boxes until wave 2.
@@ -198,3 +209,7 @@ yet inside the Spawn game (port values to lib/light + rim.js = wave
   9a48021f93, dream-girl 4e9f12840d, Bannon-game 364b1dc7ab. Wave 1
   stills eye-checked + scripts landed cape-jones spawn/quality/;
   video render starved under VM load, rerun command above.
+- Dec 19: wave 1 video finished + landed cape-jones main 3540eb2204
+  (mp4 + PNG stills + render script, hashes verified); ghost/highlight
+  fixes in, defects named above. Next: wave 1b port grade values into
+  Spawn lib/light + rim.js.
