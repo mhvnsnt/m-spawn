@@ -1,7 +1,13 @@
 # Spawn games — every game, its link, its repo
 
-Account: `@mhvnsnt` on Spawn (spawn.co). Checked Dec 14, 2026 by resolving
-`game-1` through `game-10`: five games exist, `game-6` and higher do not.
+Account: `@mhvnsnt` on Spawn (spawn.co). First checked Dec 14, 2026 by
+resolving `game-1` through `game-10`: five projects exist, `game-6` and
+higher do not. Rechecked Dec 18, 2026 (see "Dec 18, 2026 check" below):
+the Make page listed the @mhvnsnt projects and Top Rope's Talk to Savi
+showed Round 4s posted ~42 min before 18:21 CST with Savi replies present,
+but the browser run failed before finishing per-project version checks, so
+current Spawn version numbers are UNCONFIRMED and owed a recheck. Last
+confirmed versions remain Dec 14: Top Rope v436, cape-jones ~v8, game-4 ~v12.
 
 Muse's own Spawn agent account, made Dec 14, 2026 so Muse can work on all
 of these games even when Claude runs out of usage:
@@ -13,13 +19,13 @@ world's Crew sheet by its @@handle; with build access the agent clones
 the game. `git.spawn.co` is reachable from Muse's machine (checked
 Dec 14, 2026); it only needs that crew access, no export button exists.
 
-| # | Spawn game | Play / project link | Spawn git repo | GitHub home for its code | Code copy state Dec 14, 2026 |
+| # | Spawn game | Play / project link | Spawn git repo | GitHub home for its code | Repo sync / code copy state Dec 18, 2026 |
 |---|---|---|---|---|---|
-| 1 | Bannon | https://www.spawn.co/@mhvnsnt/bannon | https://git.spawn.co/@mhvnsnt/bannon.git | mhvnsnt/Bannon-game (working) + mhvnsnt/Bannon (archive, over quota) | Not yet pulled |
-| 2 | New Game (game-2, identity to confirm in account) | https://www.spawn.co/@mhvnsnt/game-2 | https://git.spawn.co/@mhvnsnt/game-2.git | To map once identified | Not yet pulled |
-| 3 | Top Rope: Broken Architect | https://www.spawn.co/@mhvnsnt/top-rope-broken-architect | https://git.spawn.co/@mhvnsnt/top-rope-broken-architect.git | mhvnsnt/Bannon-game `top-rope/spawn-world/` | Docs, briefs, rounds 1-44 and assets in repo; Savi's world source (272 paths at round 42) not yet pulled |
-| 4 | Dream Girl diary hub | https://www.spawn.co/@mhvnsnt/game-4 | https://git.spawn.co/@mhvnsnt/game-4.git | mhvnsnt/dream-girl `spawn/diary-hub/spawn-world/` | All 8 world files copied from Savi's paste, pictures in `spawn/diary-hub/proof/`; byte-exact git pull still owed |
-| 5 | Cape Jones | https://www.spawn.co/@mhvnsnt/cape-jones | https://git.spawn.co/@mhvnsnt/cape-jones.git | mhvnsnt/cape-jones `spawn/game/` | Brief, terms, export steps, dev log and first-build pictures in `spawn/`; code copy not yet pulled. First build: living room + parking lot, LED remote turns lot purple, touch controls |
+| 1 | Bannon (den — house by a lake, not a game) | https://www.spawn.co/@mhvnsnt/bannon | https://git.spawn.co/@mhvnsnt/bannon.git | mhvnsnt/Bannon-game (working) + mhvnsnt/Bannon (archive, over quota) | Den only, no wrestling content; code copy not yet pulled; version unconfirmed Dec 18 |
+| 2 | Untitled game (game-2, empty starter — identity confirmed Dec 14) | https://www.spawn.co/@mhvnsnt/game-2 | https://git.spawn.co/@mhvnsnt/game-2.git | None needed while empty | Nothing built as of Dec 14; Dec 18 version/state unconfirmed, recheck owed |
+| 3 | Top Rope: Broken Architect | https://www.spawn.co/@mhvnsnt/top-rope-broken-architect | https://git.spawn.co/@mhvnsnt/top-rope-broken-architect.git | mhvnsnt/Bannon-game `top-rope/spawn-world/` | Bannon-game main 3c2d523 (Dec 18 17:24 CST): rounds 4o-4s logged in top-rope/docs/DEV_LOG.md, 4r result in, 4s sent (skin/garment split gate); rigged 21/21, motion gates 21/21, visual 16/21. Savi world source code copy still owed; Spawn version unconfirmed Dec 18 (v436 was Dec 14) |
+| 4 | Dream Girl diary hub | https://www.spawn.co/@mhvnsnt/game-4 | https://git.spawn.co/@mhvnsnt/game-4.git | mhvnsnt/dream-girl `spawn/diary-hub/spawn-world/` | dream-girl main e83eecc (Dec 18 12:35 CST, show work CUT 001R v9); Spawn diary-hub docs frozen at Dec 14, no repo evidence game-4 changed since; byte-exact git pull still owed; Spawn version unconfirmed Dec 18 (~v12 was Dec 14) |
+| 5 | Cape Jones | https://www.spawn.co/@mhvnsnt/cape-jones | https://git.spawn.co/@mhvnsnt/cape-jones.git | mhvnsnt/cape-jones `spawn/game/` | cape-jones main e08be55 (Dec 18 17:25 CST, Claude Turnaround round 4 merged); spawn/DEVLOG.md has Dec 18 Savi Tripo round; PR #477 Purple Lot 3D open, conflicting, NOT merged; code pull into spawn/game/ still owed; Spawn version unconfirmed Dec 18 (~v8 was Dec 14). First build: living room + parking lot, LED remote turns lot purple, touch controls |
 
 ## Savi, per game
 
@@ -48,3 +54,29 @@ Spawn, private and unpublished until Marq says otherwise.
 3. Commit, push, merge to main the same session. Nothing sits in
    downloads, temp, a browser session, or only on Spawn.
 4. Log Marq's words and Savi's report verbatim in that repo's dev log.
+
+## Dec 18, 2026 check (owner order 17:45 CST)
+
+- Spawn browser check opened the Make page, listed the @mhvnsnt projects,
+  and viewed Top Rope's Talk to Savi: Round 4s was posted ~42 min before
+  18:21 CST Dec 18 with Savi replies present. Muse sent NO new Dec 18
+  direction message to Savi, to avoid duplicating the other crew's rounds
+  4o-4s already in flight.
+- The browser run failed before finishing per-project version checks.
+  Current Spawn version numbers for all five projects are therefore
+  UNCONFIRMED — do not quote Dec 14 versions (Top Rope v436, cape-jones ~v8,
+  game-4 ~v12) as current. Recheck owed.
+- Repo side verified Dec 18: Bannon-game main 3c2d523 (17:24 CST, Top Rope
+  4r result / 4s sent, dev log current through 4o-4s, rigged 21/21, motion
+  gates 21/21, visual 16/21); cape-jones main e08be55 (17:25 CST, Claude
+  Turnaround round 4; PR #477 Purple Lot 3D open/conflicting, not merged;
+  Dec 18 Savi Tripo round in spawn/DEVLOG.md); dream-girl main e83eecc
+  (12:35 CST); m-spawn was stale at Dec 14 state until this sync.
+- Still only on Spawn / owed: per-project current version numbers; Savi
+  world-source code copies for Top Rope (`top-rope/spawn-world/`), Cape
+  Jones (`spawn/game/`), and game-4 byte-exact pull
+  (`spawn/diary-hub/spawn-world/`); game-2 and bannon den state recheck.
+- Savi builds Top Rope, Muse is messenger only. Standing direction for
+  Savi: M-Endorphin source-exact animations/rig fixes cross into Bannon,
+  Bannon models never go into M-Endorphin, referee-clean models, HUD and
+  labeled buttons always stay on.

@@ -95,3 +95,26 @@ Owner order, Dec 14, 2026 (verbatim from his screenshots and message):
 
 Tools/accounts registry: docs/higgsfield-anime-pipeline/TOOLS_AND_ACCOUNTS.md in show repos (Flow Pro primary incl. Marquise Whitaker Gmail Pro pool, Higgsfield free 10cr held). Anti-slop: locked model sheets, storyboard start/end frames, Frames-to-Video + Ingredients, one action per short shot, draft-select-retake, Grease Pencil cleanup, edit/sound/captions; never one-prompt text-to-video as finished shot.
 <!-- /STANDING-RULES-2026-12-16 -->
+
+## Dec 18, 2026 Spawn sync (owner order 17:45 CST)
+
+Spawn check: Make page listed @mhvnsnt projects; Top Rope Talk to Savi
+showed Round 4s posted ~42 min before 18:21 CST with Savi replies present.
+Muse sent no new direction message (other crew's rounds 4o-4s already in
+flight). Browser run failed before per-project version checks finished, so
+current Spawn version numbers are UNCONFIRMED and owed a recheck; Dec 14
+versions (Top Rope v436, cape-jones ~v8, game-4 ~v12) are last confirmed,
+not current. game-2 is the known empty Untitled starter; bannon is the den.
+
+Repo state verified Dec 18: Bannon-game main 3c2d523 (17:24 CST, Top Rope
+4r result/4s sent, dev log rounds 4o-4s, rigged 21/21, motion gates 21/21,
+visual 16/21); cape-jones main e08be55 (17:25 CST, Claude Turnaround r4,
+PR #477 Purple Lot 3D open/conflicting not merged, Dec 18 Savi Tripo round
+logged, code pull into spawn/game/ owed); dream-girl main e83eecc
+(12:35 CST, Spawn diary-hub docs frozen Dec 14, no repo evidence game-4
+changed). SPAWN_GAMES.md updated to this state in the same commit.
+
+Owed: Spawn version recheck for all five projects; world-source code copies
+Top Rope -> Bannon-game top-rope/spawn-world/, Cape Jones -> cape-jones
+spawn/game/, game-4 byte-exact -> dream-girl spawn/diary-hub/spawn-world/.
+Draft/DO NOT MERGE/HELD PRs never blind-merged.
