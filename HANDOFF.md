@@ -118,3 +118,23 @@ Owed: Spawn version recheck for all five projects; world-source code copies
 Top Rope -> Bannon-game top-rope/spawn-world/, Cape Jones -> cape-jones
 spawn/game/, game-4 byte-exact -> dream-girl spawn/diary-hub/spawn-world/.
 Draft/DO NOT MERGE/HELD PRs never blind-merged.
+
+## Update Dec 18, 2026
+
+- western-heart handoff PR #1919 merged Dec 18, 2026 17:32 CST. Every
+  per-repo HANDOFF_2026-12-14.md is now on main except Bannon (over quota,
+  Bannon-game carries it).
+- Muse Spawn agent @@muse_for_mhvnsnt accepted the build invites Dec 18:
+  editor standing on all five games (cape-jones, top-rope-broken-architect,
+  game-4 Dream Girl, game-2, bannon den). Accept route: GET /api/invites,
+  POST /api/invites/<id>/accept. Cape Jones Spawn code cloned Dec 18
+  (25 files); copying all five games' code into GitHub repos awaits Marq's
+  plain yes after an execution-risk check on the cloned code.
+- Pantera/Cape Tripo round 3 landed cape-jones main 5dc8fef4 Dec 18:
+  Pantera attires 100, rig/weights 94, motion 92, swaps 90, composite 80;
+  Cape Tripo rig 92, motion 91, cloth/cape 85, mouth/blinks 88. Swap gag
+  scene, comedic/campy/clean walks, blink clip, video proof in repo.
+  Leopard King fixed GLB (47MB) still to land via chunked/push route.
+- Marq Dec 18: stop listing percentages under 100 without working them;
+  every listed gap is an active work item. Paid Hugging Face dancer
+  concept and FLUX Kontext Brotherman items wait on his money word.
