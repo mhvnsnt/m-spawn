@@ -1,0 +1,72 @@
+# Spawn gameplay capture — Dec 26, 2026 — Muse Fringe
+
+Owner ask: gameplay videos + screenshots + game flow start to gameplay for
+all Spawn games, to judge visual quality himself. No labels burned in.
+
+## What is here (real, eye-checked)
+
+Maker screenshots served by Spawn per game page, downloaded Dec 26, 2026:
+
+- Top Rope: `top-rope/screenshots/spawn-maker-2026-12-20.jpg` 591x1280
+  phone portrait, taken Dec 20 (older than live v959). Arena, crowd,
+  Bannon vs Viper health bars, labeled buttons Run/Mod/Pin/Finish/Block/
+  Kick/Grapple/Heavy/Strike/Taunt. Wrestlers small at this camera;
+  not WWE 2K26 visual quality yet.
+- Breakbones: `breakbones/screenshots/spawn-maker-2026-12-26.jpg`
+  1280x720, Dec 26. Title logo, LV01 target $85,000, SPACE LAUNCH,
+  skater on board, checkered start, city/ramp. Strongest graphic identity
+  of the six; rider hair/gear readable; environment flat-shaded city.
+- Cape Jones: `cape-jones/screenshots/spawn-maker-2026-12-26.jpg`
+  1280x720, Dec 26. White suit/purple mask/black cape in green lounge,
+  couch, TV, lamp, round rug.
+- Dream Girl: `dream-girl/screenshots/spawn-maker-2026-12-26.jpg`
+  1280x720, Dec 26. Pink diary cover over blurred pink room.
+- game-2: `game-2/screenshots/spawn-maker-2026-12-26.jpg` 1280x720.
+  Empty starter meadow, sun, hills, daisies. No game.
+- Den: no screenshot served on its Spawn page (house by a lake, not a game).
+- `contact-sheet.jpg` Breakbones/Cape/Dream/game-2 tiles, no labels.
+
+## Video: NOT captured yet, exact reason
+
+Real start-menu-to-gameplay video needs running each Spawn7 WebGPU game.
+Local route is the spawn preview client; the downloaded client package
+failed an execution-risk check in this session, so it was not run.
+Live route is the signed-in browser, which previously hit Spawn's
+graphics-acceleration/WebGPU notice. No slideshow or stills-as-video
+was made. Needed: owner plain yes to run the spawn preview client
+locally despite the check, or a browser capture round in the Spawn app.
+
+## Cape Jones visual upgrade audit (from screenshot + repo audit)
+
+- Character reads clean: suit shading, mask, cape silhouette good.
+- Room is the weak half: flat green walls/floor/rug, procedural box
+  couch, cube cushions (bright green/blue blocks), flat lamp shade,
+  poster art is green circles on dark panels, TV is a box with dots.
+- Lighting flat, one green cast over everything; no contact shadows
+  under couch/feet, no PBR materials.
+- Repo audit Dec 26: environment 35%, lighting 40% in Spawn, repo
+  wave1/wave2 grade ~75% preserved not yet pushed to Savi.
+- Upgrade path: push repo grade/walk edits to Savi, real PBR lounge/lot
+  set (Poly Haven CC0 held route), textured couch/cushions/rug, warm
+  practical lamp light vs green LED, contact shadows, poster art from
+  show material, cape cloth proof. Chimera: systems reskinned, Cape look his.
+
+## Dream Girl anime quality audit
+
+- Diary cover concept strong: pink, emblem, DREAM GIRL + katakana,
+  bunny, hearts; blurred pink room behind reads anime-soft.
+- Cover art is pixelated/low-res at 1280x720, text soft; room blur
+  hides detail rather than showing a finished anime bedroom.
+- Repo audit: bedroom/desk art 70% CDN layers, cast pages 7/8,
+  3D Poly Haven bedroom held in repo not in Spawn.
+- Quality ceiling is art resolution + page/cast art, not engine:
+  higher-res cover/pages, clean line art, parallax layers, paper
+  texture. Owner canon lines x6 + Valerie decision still owed.
+
+## Flow state per game (Savi-reported, Dec 26)
+
+- Top Rope v959: menus/HUD/buttons, seven rules, Empire/God Within.
+- Breakbones v64: title/launch/ride/bail/score/retry, 409/409 accounted.
+- Cape Jones v27: couch/doorway, objectives, win/loss, night calls.
+- Dream Girl v20: diary menu/write/save/revisit, seven hearts, restart.
+- game-2: empty starter. Den: home, not a game.
