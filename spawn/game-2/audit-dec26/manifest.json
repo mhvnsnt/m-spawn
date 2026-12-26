@@ -1,0 +1,14 @@
+{
+ "audit": "AUDIT-OTHER-SPAWN-DEC26.md",
+ "audit_sha256": "8996c84d5294c4106da651b1a3ab37a617f9c7078541f2e88104fa9b2a96d4e9",
+ "audit_bytes": 7654,
+ "repo": "mhvnsnt/m-spawn",
+ "game_path": "spawn/game-2/audit-dec26",
+ "spawn_head": "2d385f6805af5822cc2286e9bdb617bdfd993ea2",
+ "spawn_files": 13,
+ "spawn_bytes": 26226,
+ "accounted_pct": "game 0 / starter 100",
+ "commercial_needed": "none as designed; see audit table",
+ "signed": "Muse Fringe",
+ "date": "2026-12-26"
+}
