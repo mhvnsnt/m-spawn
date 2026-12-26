@@ -1,0 +1,81 @@
+{
+  "group": "E-dream",
+  "date": "2026-12-26",
+  "signed": "Muse Fringe",
+  "zero_deletions": true,
+  "method": "local filename sweep 221372 names/32757 dirs + targeted content checks + GitHub code search user:mhvnsnt (rate limit 403 on Persona query, hard stop, no retry)",
+  "titles": [
+    {
+      "title": "Animal Crossing (New Horizons systems)",
+      "slug": "animal-crossing",
+      "held_local_files": 0,
+      "held_local_bytes": 0,
+      "github": "GitHub code search user:mhvnsnt 'Animal Crossing': 15 hits, top in mhvnsnt/physics-playground-pwa: lab/lab-expansion.js, docs/horizontal-vertical-expansion.md, docs/top5-systems-study.md, docs/games-we-pull-from-2026-11-05.md, docs/session-log-2026-11-03.md (study docs, NOT game assets; not fetched this run - GitHub API rate limit 403 at 2026-12-26 18:13 UTC, hard stop). Local filename sweep 0; only local content hit is a No Man's Sky lang file anecdote (game-files-pull-dec20/nms/tools/NMSE/Resources/json/lang/en-US.json) - not held AC material.",
+      "pack": "packs/dream-animal-crossing-systems-spec.zip",
+      "pack_bytes": 31723,
+      "pack_sha256": "0e4c253d287f091c8f2dc22730de4515b37ed91fe0893e164dffa32700365876",
+      "files_in_pack": 10,
+      "status": "UNHELD-SPEC"
+    },
+    {
+      "title": "Stardew Valley",
+      "slug": "stardew-valley",
+      "held_local_files": 0,
+      "held_local_bytes": 0,
+      "github": "GitHub code search user:mhvnsnt 'Stardew': 38 hits, top in mhvnsnt/physics-playground-pwa: lab/lab-animlib.js, docs/games-we-pull-from-2026-11-05.md, docs/clean-ui/RESEARCH.md, docs/island-wiring/world/WIRED.md, docs/clean-ui/MANIFEST.md (study docs, not assets; not fetched - GitHub rate limit 403). Local filename sweep 0, local content search 0 in checked dirs.",
+      "pack": "packs/dream-stardew-valley-systems-spec.zip",
+      "pack_bytes": 31487,
+      "pack_sha256": "b7dd70ff6d00054f99509d722fe4dcc04db3675a38381006fefe41ae35fff418",
+      "files_in_pack": 10,
+      "status": "UNHELD-SPEC"
+    },
+    {
+      "title": "Persona (diary/calendar + social links)",
+      "slug": "persona-diary-calendar",
+      "held_local_files": 0,
+      "held_local_bytes": 0,
+      "github": "GitHub code search for 'Persona' NOT completed: API rate limit 403 hit on that query (2026-12-26 18:13 UTC), hard stop, no retry. Local filename sweep: 93 'persona' substring hits, ALL false positives verified (personalized-monogram goals, impersonate.py, WWE PersonasScreen.tsx x4, cpu-personality.js, PersonalVehicle*, TiraPersona.json Soulcalibur value type, megami_personality.json). Zero Atlus Persona material held locally.",
+      "pack": "packs/dream-persona-diary-calendar-systems-spec.zip",
+      "pack_bytes": 31519,
+      "pack_sha256": "a06b3c488e1372e54d88320d01124360ca2a5e4d1941048339f5b2c7f138cb21",
+      "files_in_pack": 10,
+      "status": "UNHELD-SPEC"
+    },
+    {
+      "title": "Doki Doki Literature Club",
+      "slug": "doki-doki-literature-club",
+      "held_local_files": 0,
+      "held_local_bytes": 0,
+      "github": "GitHub code search user:mhvnsnt 'Doki Doki': 0 hits. Local filename sweep 0 (doki/ddlc/literature-club). Nothing held.",
+      "pack": "packs/dream-doki-doki-literature-club-systems-spec.zip",
+      "pack_bytes": 31084,
+      "pack_sha256": "44d9fdfd0a341feb94ed351a558eddb64f146ff6514cf9012bf335c5202a75d3",
+      "files_in_pack": 10,
+      "status": "UNHELD-SPEC"
+    },
+    {
+      "title": "The Sims (4 systems)",
+      "slug": "the-sims",
+      "held_local_files": 0,
+      "held_local_bytes": 0,
+      "github": "GitHub code search user:mhvnsnt 'The Sims': 200 hits (cap), top in mhvnsnt/physics-playground-pwa: docs/teardown/patterns-fortnite-sims.md, docs/teardown-sims4.md, local/hold-none-team-lifesim/sims-tamagotchi-design.md, work/hold-none-work/team-lifesim/sims-tamagotchi-design.md, local/hold-none-team-lifesim/sims-tamagotchi.js (his own teardown/design docs + lifesim code, not EA assets; not fetched - GitHub rate limit 403). Local filename sweep for sims: 0.",
+      "pack": "packs/dream-the-sims-systems-spec.zip",
+      "pack_bytes": 31353,
+      "pack_sha256": "dbf71a12f348bb8bec30f1dd1dcbf9e95bafa4001b72e671a9b984eddab7625e",
+      "files_in_pack": 10,
+      "status": "UNHELD-SPEC"
+    },
+    {
+      "title": "Dress-up games (Dress to Impress etc)",
+      "slug": "dress-up-games",
+      "held_local_files": 0,
+      "held_local_bytes": 0,
+      "github": "GitHub code search user:mhvnsnt 'Dress to Impress': 12 hits, top mhvnsnt/physics-playground-pwa docs/teardown-koikatsu-party.md (mention), rest corpus/research mentions; no DTI assets/code. Local filename sweep dress-up/dressup/dress-to-impress: 0. Memory: his wife loves Dress to Impress on Roblox (Dec 17, 2026) - reference knowledge in family, no held files.",
+      "pack": "packs/dream-dress-up-games-systems-spec.zip",
+      "pack_bytes": 31249,
+      "pack_sha256": "cec8b042c63e9358834e2ee714c98a2d33d7ea7adcf7087d82e1ed35c95ac88a",
+      "files_in_pack": 10,
+      "status": "UNHELD-SPEC"
+    }
+  ]
+}
