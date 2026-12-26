@@ -70,3 +70,27 @@ locally despite the check, or a browser capture round in the Spawn app.
 - Cape Jones v27: couch/doorway, objectives, win/loss, night calls.
 - Dream Girl v20: diary menu/write/save/revisit, seven hearts, restart.
 - game-2: empty starter. Den: home, not a game.
+
+## Video attempt Dec 26 12:32 CST owner yes — local route blocked, exact
+
+Owner plain yes run spawn preview client locally. Done: client browser
+runtime installed, all six worlds cloned fresh (Top Rope ea73e6c 674
+files, Breakbones a688080 391, Cape 45ee469 31, Dream 78fdcd2 19,
+game-2 5d99b38 13, den 9550ac1 109), `spawn preview` serves each game
+locally, engine boots (`__core.edges.drew` fires), WebGPU adapter is
+SwiftShader (no GPU device on this VM: no /dev/dri, no Vulkan ICD).
+Present/composite is blank dark (#080d29) in headless shell, full
+Chromium headless, and headed Xvfb, with documented Linux switches
+(--enable-unsafe-webgpu --use-angle=vulkan --enable-features=Vulkan
+--disable-vulkan-surface --use-vulkan=swiftshader, 640x360, 2min wait)
+and GL swiftshader (graphics device stops, "Restart your browser").
+Recorded webm was blank and deleted, not presented as gameplay.
+`spawn play`/`look` GPU boxes refuse: agent @@muse_for_mhvnsnt is not
+person-linked. Chromium egress to spawn.co is tunnel-blocked, so
+login-link @dev cannot open in local Chromium either.
+
+Capture script ready: `capture.mjs` (preview + Playwright recordVideo,
+per-game input sequences, cutscene keys Cape C/Space/H, Dream V).
+Working route: GPU browser (parent cloud browser signed in @mhvnsnt,
+or Spawn app) open each @dev, record ~60s start flow; or person-link
+the agent so spawn play/look GPU boxes open. No slideshow made.
