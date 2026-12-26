@@ -110,3 +110,32 @@ branches together, Top Rope material fixes/adds to Bannon and vice versa,
 video proof per wave; the copy above is the clean Savi tree inside Bannon,
 not a standalone silo. Repeat the pull after every future Savi round.
 No credentials in any repo; Spawn sign-in Google only, agent clicks.
+
+## Dec 26, 2026 convergence pull (owner order)
+
+Convergence loop: repo material into Savi, Savi work pulled back into
+repos, wired, landed main merged clean, then back into Savi; divergent
+branches mix and converge without deleting anything. Same for all games.
+
+Pulled Dec 26, 2026 (Spawn heads, files, repo commits):
+- Top Rope: Broken Architect head 1f65f7b2, 573 files (was 350 Dec 18;
+  +223 added, 66 changed, 0 gone) into Bannon-game `top-rope/spawn-world/`,
+  commit 8c50b48. Private v868 per Savi Dec 26, partial.
+- Bannon den head 70c34853, 109 files, only AGENTS.md changed since
+  Dec 18, into Bannon-game `spawn/bannon-den/`, commit 8c50b48.
+- Cape Jones head 1bd16454, 25 files, only AGENTS.md changed in Spawn
+  since Dec 18, into cape-jones `spawn/game/`, commit ff4978f.
+  Repo-side Dec 19 unhunched-walk edits preserved in place, not yet in
+  Spawn; push back to Savi next round.
+- game-4 Dream Girl diary hub head cbe65534, 13 files, only AGENTS.md
+  changed in Spawn since Dec 18, into dream-girl
+  `spawn/diary-hub/spawn-world/`, commit 9f2eb90. Repo-side book/diary
+  edits preserved in place.
+- game-2 head 2d385f68, 13 files, only AGENTS.md changed since Dec 18,
+  into m-spawn `spawn/game-2/`, commit f70a19b. Still empty starter.
+- Breakbones: Hall of Meat (private v26 Dec 25, 0 plays): git pull
+  BLOCKED, `git.spawn.co/@mhvnsnt/breakbones-hall-of-meat.git` not found
+  for @@muse_for_mhvnsnt (never invited to build; missed Dec 14
+  inventory). Browser step owed: invite @@muse_for_mhvnsnt to build on
+  Breakbones, accept, then pull into Breakbones-hall-of-meat repo.
+  All six projects private/unpublished, 0 plays/likes/reviews Dec 25.
