@@ -1,73 +1,73 @@
 {
-  "game": "game-2",
-  "name": "Untitled starter (game-2)",
-  "spawn_head": "cf874b0d19a78ef4b5a4bf2b9073d7b75820f679",
-  "copied_utc": "2026-12-19T02:39:30.882453+00:00",
-  "files": [
-    {
-      "path": "AGENTS.md",
-      "bytes": 1020,
-      "sha256": "875bcc65e660e2a0407789ed2ef8418fb11b31da7c31b87a3cbdc4053e742881"
-    },
-    {
-      "path": "CLAUDE.md",
-      "bytes": 11,
-      "sha256": "336cc4fbf19beaada7ccf9986414fa91851a8d7a07dfb3ccbe800a69eed0ab49"
-    },
-    {
-      "path": "eye.js",
-      "bytes": 1715,
-      "sha256": "1c1cbb76c98f385ffead0ec4c64312943f9e35e34707434ae0c60ecb6784f76d"
-    },
-    {
-      "path": "follow.js",
-      "bytes": 1596,
-      "sha256": "26ece5851f89070122ca25c63ea4c2bb42d0edc4d4911fb29f35d25ace238108"
-    },
-    {
-      "path": "geometry/scatter.js",
-      "bytes": 2648,
-      "sha256": "ed9c3a948c1c27cc396aaed569566ed4d978ce7afac5220550fea0f102eb8890"
-    },
-    {
-      "path": "land/ground.js",
-      "bytes": 3025,
-      "sha256": "c2b96dfa8b8804cf245c9a06d81761e43048452ae605291f28b0b5ff779593c8"
-    },
-    {
-      "path": "look.js",
-      "bytes": 6546,
-      "sha256": "c54de15c7b15d342df4b7a4f319dc4dae3b4d8e35defab31049fd6d5eb0e109a"
-    },
-    {
-      "path": "pad.js",
-      "bytes": 1177,
-      "sha256": "9c691d730606db9e79648dff7e15e1dcedfbbf328173c45d7be73fb54d4c6e01"
-    },
-    {
-      "path": "sun.yml",
-      "bytes": 288,
-      "sha256": "05afcda0cc49bcd870d449ffe9d481aa30e6a6ba4dc88bbd9134fe899867b730"
-    },
-    {
-      "path": "walk.js",
-      "bytes": 3460,
-      "sha256": "4748ae596f085419d1de97f571563594711166c89d40f39096ae13db924d7cf6"
-    },
-    {
-      "path": "world.config.yaml",
-      "bytes": 43,
-      "sha256": "a5f515a245b59a4fed377f14817ed5a65eb76591fdf60fa983df4343d56c264e"
-    },
-    {
-      "path": "world.yml",
-      "bytes": 60,
-      "sha256": "1da507183d459a4741efc1b03ef8fc56dba197f3bf52dd2bb79f7b3593e5b799"
-    },
-    {
-      "path": "you.yml",
-      "bytes": 466,
-      "sha256": "c5120302b5ba289216999ccb743207f29cb841e89ea1fec32979d7f53e0c5fd5"
-    }
-  ]
+ "game": "game-2",
+ "name": "Untitled game-2",
+ "spawn_head": "2d385f6805af5822cc2286e9bdb617bdfd993ea2",
+ "copied_utc": "2026-12-26T14:26:16.833885+00:00",
+ "files": [
+  {
+   "path": "AGENTS.md",
+   "bytes": 5191,
+   "sha256": "800ca81e661514cd10fcc1d473f824978864fc8a5395f89025f873f023e2eb27"
+  },
+  {
+   "path": "CLAUDE.md",
+   "bytes": 11,
+   "sha256": "336cc4fbf19beaada7ccf9986414fa91851a8d7a07dfb3ccbe800a69eed0ab49"
+  },
+  {
+   "path": "eye.js",
+   "bytes": 1715,
+   "sha256": "1c1cbb76c98f385ffead0ec4c64312943f9e35e34707434ae0c60ecb6784f76d"
+  },
+  {
+   "path": "follow.js",
+   "bytes": 1596,
+   "sha256": "26ece5851f89070122ca25c63ea4c2bb42d0edc4d4911fb29f35d25ace238108"
+  },
+  {
+   "path": "geometry/scatter.js",
+   "bytes": 2648,
+   "sha256": "ed9c3a948c1c27cc396aaed569566ed4d978ce7afac5220550fea0f102eb8890"
+  },
+  {
+   "path": "land/ground.js",
+   "bytes": 3025,
+   "sha256": "c2b96dfa8b8804cf245c9a06d81761e43048452ae605291f28b0b5ff779593c8"
+  },
+  {
+   "path": "look.js",
+   "bytes": 6546,
+   "sha256": "c54de15c7b15d342df4b7a4f319dc4dae3b4d8e35defab31049fd6d5eb0e109a"
+  },
+  {
+   "path": "pad.js",
+   "bytes": 1177,
+   "sha256": "9c691d730606db9e79648dff7e15e1dcedfbbf328173c45d7be73fb54d4c6e01"
+  },
+  {
+   "path": "sun.yml",
+   "bytes": 288,
+   "sha256": "05afcda0cc49bcd870d449ffe9d481aa30e6a6ba4dc88bbd9134fe899867b730"
+  },
+  {
+   "path": "walk.js",
+   "bytes": 3460,
+   "sha256": "4748ae596f085419d1de97f571563594711166c89d40f39096ae13db924d7cf6"
+  },
+  {
+   "path": "world.config.yaml",
+   "bytes": 43,
+   "sha256": "a5f515a245b59a4fed377f14817ed5a65eb76591fdf60fa983df4343d56c264e"
+  },
+  {
+   "path": "world.yml",
+   "bytes": 60,
+   "sha256": "1da507183d459a4741efc1b03ef8fc56dba197f3bf52dd2bb79f7b3593e5b799"
+  },
+  {
+   "path": "you.yml",
+   "bytes": 466,
+   "sha256": "c5120302b5ba289216999ccb743207f29cb841e89ea1fec32979d7f53e0c5fd5"
+  }
+ ]
 }
